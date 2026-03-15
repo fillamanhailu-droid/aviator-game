@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="am">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Anbesa Aviator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-app">
+        <div class="header">BALANCE: <span id="balance">0.00</span> ETB</div>
+        <div class="main-display">
+            <h1 id="multiplier">1.00x</h1>
+            <img id="plane" src="https://i.ibb.co/L5Mv9fM/plane.png" alt="plane">
+        </div>
+        <div class="bet-area">
+            <input type="number" id="bet-amount" placeholder="ውርርድ መጠን (ETB)">
+            <button id="bet-btn" class="btn-primary" onclick="startGame()">BET</button>
+            <button id="cashout-btn" class="btn-warning" style="display:none;" onclick="cashOut()">CASHOUT</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
